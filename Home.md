@@ -1,4 +1,4 @@
-#Initial wiki entry#
+#Repo description#
 This repo contains the code for web pages(HTML), css and the java script for various websites, most a work in progress in my free time.
 
 ##Walking dead website##
